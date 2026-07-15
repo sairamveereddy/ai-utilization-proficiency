@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or reference this work, please cite it as below."
+title: "From Detection to Proficiency: The Coming Inversion of Academic AI Policy and a Framework for Assessing Student AI Utilization in Higher Education (2026\u20132035)"
+type: generic
+authors:
+  - family-names: "Veereddy"
+    given-names: "Sairam Kumar Reddy"
+    affiliation: "Independent Researcher"
+date-released: "2026-07-15"
+license: CC-BY-4.0
+# Uncomment and fill in after Zenodo assigns your DOI:
+# doi: 10.5281/zenodo.XXXXXXX
+keywords:
+  - generative artificial intelligence
+  - assessment reform
+  - academic integrity
+  - prompt engineering
+  - higher education
+  - AI literacy
